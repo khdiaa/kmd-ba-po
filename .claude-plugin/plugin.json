@@ -1,0 +1,6 @@
+{
+  "name": "kmd",
+  "version": "0.1.0",
+  "description": "KMD BA-PO: a business-analysis orchestrator (BA -> validation -> requirements -> user stories) with an on-demand skill library.",
+  "skills": "./skills"
+}
