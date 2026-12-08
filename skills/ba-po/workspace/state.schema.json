@@ -10,6 +10,8 @@
     "doc_type": {"enum": ["BRD", "FRD", "PRD", "SRS", null]},
     "domains": {"type": "array", "items": {"type": "string"}},
     "gates": {"enum": ["review", "auto"]},
+    "scope": {"enum": ["full", "from-step", "only"]},
+    "selected_stages": {"type": "array", "items": {"enum": ["ba", "validation", "requirements", "stories"]}},
     "stages": {
       "type": "object",
       "required": ["ba", "validation", "requirements", "stories"],

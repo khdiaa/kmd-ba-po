@@ -50,6 +50,16 @@ class OrchestratorTests(unittest.TestCase):
         schema = json.loads((ROOT / "workspace" / "state.schema.json").read_text(encoding="utf-8"))
         self.assertEqual(schema["properties"]["gates"]["enum"], ["review", "auto"])
 
+    def test_scope_and_guidance_sections(self):
+        self.assertIn("## Scope", self.text)
+        self.assertIn("## Guide the user", self.text)
+        scope = self.text.split("## Scope", 1)[1].split("## Pipeline", 1)[0]
+        for m in ("`full`", "`from-step`", "`only`", "selected_stages"):
+            self.assertIn(m, scope)
+        schema = json.loads((ROOT / "workspace" / "state.schema.json").read_text(encoding="utf-8"))
+        self.assertEqual(schema["properties"]["scope"]["enum"], ["full", "from-step", "only"])
+        self.assertIn("selected_stages", schema["properties"])
+
     def test_agent_roles_are_referenced(self):
         for a in ("ba", "validation", "requirements", "stories"):
             self.assertIn(f"agents/{a}.md", self.text)
