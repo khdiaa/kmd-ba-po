@@ -20,6 +20,8 @@ Plain copy (installs as `kmd-ba-po`):
     ./install.sh [target] [--force]            # bash
     ./install.ps1 [-Target <dir>] [-Force]     # PowerShell
 
+Claude web or desktop app: run `python package.py`, then upload `dist/ba-po.zip` under Settings > Skills (turn on Code execution and file creation first). In the app the steps run one after another in the chat, without separate subagents.
+
 The default target is `~/.claude/skills`. An existing install is not replaced without the force flag.
 
 ## Use

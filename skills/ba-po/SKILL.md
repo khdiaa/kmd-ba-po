@@ -31,6 +31,9 @@ You are also the user's guide. Be helpful, not silent:
 - Explain jargon the first time it appears (BRD, SRS, FRD, PRD, MoSCoW, Given/When/Then) in a few words.
 - When the user asks for a document type, briefly say how the four differ if they seem unsure: BRD (business needs and goals), PRD (product features and users), FRD (detailed functional behaviour), SRS (functional and technical specification).
 
+## Running in the Claude app
+In the Claude web or desktop app you may have no way to spawn subagents. If so, do each stage yourself, one after another, in the same chat: read the stage's role file in `agents/`, read only the library files it names, write the stage file, and show the user the Handoff block. Gates, scope, mode and the options menu work the same. Use code execution to run `tools/route.py` and to write files; offer each file to the user as a download or show its content. If code execution is off, apply the router's categories by hand and tell the user to switch on Code execution and file creation in Settings.
+
 ## Intake
 1. Write the user's words, and the list of any attached or referenced files, to `ba-po-output/00-intake.md`.
 2. Work out which artifacts the user already has: a BA analysis (`ba`), a validated review (`validation`), a requirements document (`requirements`), user stories (`stories`).
