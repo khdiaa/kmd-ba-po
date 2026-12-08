@@ -9,7 +9,7 @@
     "start_stage": {"enum": ["ba", "validation", "requirements", "stories", "options", "answer"]},
     "doc_type": {"enum": ["BRD", "FRD", "PRD", "SRS", null]},
     "domains": {"type": "array", "items": {"type": "string"}},
-    "gates": {"enum": ["pause", "straight"]},
+    "gates": {"enum": ["review", "auto"]},
     "stages": {
       "type": "object",
       "required": ["ba", "validation", "requirements", "stories"],

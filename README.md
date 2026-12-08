@@ -27,11 +27,11 @@ The default target is `~/.claude/skills`. An existing install is not replaced wi
 Ask for what you need, for example: "We want a mobile app for pharmacy stock requests; write a BRD and stories."
 
     intake -> BA -> validation -> requirements -> user stories -> options menu
-               ^ gate    ^ gate
+               (review mode: pause after every step; auto mode: no pauses)
 
 1. The orchestrator writes `00-intake.md` and runs `tools/route.py` to propose a category, start stage, document type and domains. You confirm.
 2. Each stage runs as a subagent and writes a file into `ba-po-output/`: `01-ba-analysis.md`, `02-validation.md`, `03-<BRD|PRD|SRS|FRD>.md`, `04-user-stories.md`. Progress is tracked in `state.json`.
-3. It pauses after BA and after validation. Say "run straight through" to skip pauses. A validation finding marked critical blocks the pipeline.
+3. You choose a mode at the start: `review` (default) pauses after every step so you can check or edit its output, or `auto` runs fully automatic. You can switch at any time. A critical validation finding blocks the pipeline in both modes.
 4. Re-invoking resumes from `state.json` and asks before overwriting a file you edited.
 5. Finally it offers optional deliverables, written as `05-<option>.md`.
 

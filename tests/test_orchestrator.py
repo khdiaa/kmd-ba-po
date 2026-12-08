@@ -43,6 +43,13 @@ class OrchestratorTests(unittest.TestCase):
             if it["kind"] == "option":
                 self.assertIn(f"`{it['id']}`", menu, it["id"])
 
+    def test_gates_define_review_and_auto_modes(self):
+        gates = self.text.split("## Gates", 1)[1].split("## Resume", 1)[0]
+        self.assertIn("`review`", gates)
+        self.assertIn("`auto`", gates)
+        schema = json.loads((ROOT / "workspace" / "state.schema.json").read_text(encoding="utf-8"))
+        self.assertEqual(schema["properties"]["gates"]["enum"], ["review", "auto"])
+
     def test_agent_roles_are_referenced(self):
         for a in ("ba", "validation", "requirements", "stories"):
             self.assertIn(f"agents/{a}.md", self.text)

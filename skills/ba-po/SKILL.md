@@ -32,8 +32,9 @@ Outputs go in `ba-po-output/` in the user's current project (create it if missin
    - `single-deliverable`: skip the pipeline and go to the Options menu for the named deliverable.
    - `question`: answer directly, no pipeline.
 4. Show the user a short summary: category, where it starts, document type (say so when it was assumed), domains, and the files you will write. Ask them to confirm or correct it. Treat their correction as final.
+   In the same question, ask which mode they want (see Gates): `review` (check the output of every step before the next one starts) or `auto` (run fully automatic, stop only when blocked). Default to `review` if they do not say.
 5. If `domains` is empty and the work is a new initiative, ask the single question: "What industry or system type is this for? (e.g. SaaS, healthcare, fintech, ERP, data/BI)". Re-run the router with the answer added to the request.
-6. Write `ba-po-output/state.json` (see `workspace/state.schema.json`) with `gates` set to `pause`, unless the user said to run straight through.
+6. Write `ba-po-output/state.json` (see `workspace/state.schema.json`) with `gates` set to the chosen mode (`review` or `auto`).
 
 ## Pipeline
 Run the stages from `start_stage` in this order, skipping stages the category excludes:
@@ -55,9 +56,12 @@ The subagent writes its file and replies with the Handoff block only. After it r
 Stages that depend on each other run one after another. Independent option deliverables may run in parallel.
 
 ## Gates
-Default `pause`: stop and ask for approval after `ba` and again after `validation`. At each pause, give the user: the path of the file, three to five lines of what it found, the open questions, and the choice to approve, edit the file and continue, or redo the stage with notes.
+The user chooses the mode at intake and can change it at any point by saying so (update `gates` in `state.json` when they do).
 
-After approval, `requirements` and `stories` run without a pause, and stop only on a `Status: blocked` hand-off or an open question that changes the output. If the user says "run straight through", set `gates` to `straight` and pause only on a blocked hand-off.
+- `review` (default): after every stage that finishes (`ba`, `validation`, `requirements`, `stories`) stop and ask before starting the next. Give the user: the path of the file, three to five lines of what it found, the open questions, and the choice to approve, edit the file and continue, or redo the stage with notes. Offer "switch to auto" at each pause.
+- `auto`: run every remaining stage back to back with no pauses, then show the Options menu. Stop only on a `Status: blocked` hand-off, or an open question that changes the output.
+
+In both modes a blocked hand-off stops the run (see Failure handling). In `auto`, finish by listing every file written, the assumptions and open questions collected across stages, so the user can still review everything at the end.
 
 ## Resume
 At the start, if `ba-po-output/state.json` exists, read it and offer to continue from the first stage that is not `done`, or to start a new run. Before re-running a stage whose file already exists, compare the file's modified time with the stage's recorded `updated` time. If the file is newer, the user edited it: ask before overwriting, and offer to keep their version and mark the stage `done`. Never delete earlier stage files.
