@@ -60,6 +60,13 @@ class OrchestratorTests(unittest.TestCase):
         self.assertEqual(schema["properties"]["scope"]["enum"], ["full", "from-step", "only"])
         self.assertIn("selected_stages", schema["properties"])
 
+    def test_menu_is_recommended_and_not_tied_to_stories(self):
+        menu = self.text.split("## Options menu", 1)[1]
+        self.assertIn("Recommended for you", menu)
+        self.assertIn("whatever stages ran", menu)
+        for oid in ("rtm", "uat-test-cases", "gap-analysis", "decision-log"):
+            self.assertIn(f"`{oid}`", menu.split("Then offer the full list")[0])
+
     def test_agent_roles_are_referenced(self):
         for a in ("ba", "validation", "requirements", "stories"):
             self.assertIn(f"agents/{a}.md", self.text)

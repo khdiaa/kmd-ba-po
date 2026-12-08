@@ -92,7 +92,18 @@ At the start, if `ba-po-output/state.json` exists, read it and offer to continue
 - If the router and the user disagree, the user wins.
 
 ## Options menu
-After `stories` finishes (or immediately for `single-deliverable`), tell the user what was produced and offer these optional deliverables. The user may pick any number, or none:
+Show this menu whenever a run ends, whatever stages ran: after the last selected stage finishes (including `from-step` and `only` runs that stop before `stories`), after a blocked stage is resolved and the run completes, or immediately for `single-deliverable`. Do not wait for `stories`. Tell the user what was produced, then give a short **Recommended for you** list of two to four options before the full menu. Choose them from what the stage files contain, and give each a one-line reason, for example:
+- open stakeholder or ownership questions, or many stakeholders: `stakeholder-matrix`;
+- the BA analysis names a current state and a target state, or a migration or transformation: `gap-analysis`, `process-map`;
+- cost, ROI, vendor or build-versus-buy questions: `business-case`, `vendor-evaluation`;
+- feasibility or technical risk in the open questions or validation findings: `feasibility-study`;
+- many changes to existing systems or teams: `impact-analysis`;
+- requirements and stories are done: `rtm` and `uat-test-cases` (traceability and test coverage);
+- several unresolved decisions or assumptions: `decision-log`;
+- data movement between systems: `data-flow-diagram`.
+Only recommend options that are not already written. If nothing stands out, recommend `rtm` and `uat-test-cases`.
+
+Then offer the full list. The user may pick any number, or none:
 
 - `process-map`: as-is and to-be process map, with a swimlane diagram.
 - `data-flow-diagram`: external entities, processes, data stores and flows.
@@ -107,7 +118,7 @@ After `stories` finishes (or immediately for `single-deliverable`), tell the use
 - `decision-log`: decisions with options, rationale and owner.
 - `vendor-evaluation`: weighted vendor scoring matrix.
 
-For each pick, spawn a subagent with the template file for that id plus the `03-<DOC>.md` and `04-user-stories.md` files (and `01-ba-analysis.md` when present). It writes `05-<option-id>.md`. Offer other formats (Word, Excel, Mermaid) when presenting any result.
+Ask which they want, and offer to run them one at a time (review) or all together (auto), following the chosen mode. For each pick, spawn a subagent with the template file for that id plus the `03-<DOC>.md` and `04-user-stories.md` files (and `01-ba-analysis.md` when present). It writes `05-<option-id>.md`. Offer other formats (Word, Excel, Mermaid) when presenting any result.
 
 ## Rules
 - Quote file paths, not file contents, when reporting to the user.

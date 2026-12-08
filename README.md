@@ -34,7 +34,7 @@ Ask for what you need, for example: "We want a mobile app for pharmacy stock req
 3. You choose a mode at the start: `review` (default) pauses after every step so you can check or edit its output, or `auto` runs fully automatic. You can switch at any time. A critical validation finding blocks the pipeline in both modes.
 4. You also choose how much to run: everything, from a chosen step onward, or only the steps you name. The orchestrator guides you with recommendations and explains each step before it runs.
 5. Re-invoking resumes from `state.json` and asks before overwriting a file you edited.
-6. Finally it offers optional deliverables, written as `05-<option>.md`.
+6. When the run ends, whichever steps ran, it recommends two to four optional deliverables based on what the analysis found, then offers the full list. They are written as `05-<option>.md`.
 
 Options: `business-case`, `data-flow-diagram`, `decision-log`, `feasibility-study`, `gap-analysis`, `impact-analysis`, `process-map`, `rtm`, `stakeholder-matrix`, `swot`, `uat-test-cases`, `vendor-evaluation`.
 
