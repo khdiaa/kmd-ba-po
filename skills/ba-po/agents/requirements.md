@@ -21,7 +21,7 @@ Also load every domain file the orchestrator names.
 
 ## Procedure
 1. Fill the template for the chosen document type in full. Keep the template's section order and headings.
-2. Give every requirement a unique ID using the template's prefix (BR-, FR-, NFR-, BRU-, F-, EI-). Each one links to the BA-analysis source ID it came from (OBJ, FACT, STK, Q).
+2. Give every requirement a unique ID using the prefix of the template you are filling: BRD uses BR-, BRU- (business rules) and NFR-; FRD uses F- and EI-; PRD and SRS use FR- and NFR-. Add a subsection for a prefix the template lacks rather than forcing it into another table. Each requirement links to the BA-analysis or validation ID it came from (OBJ, FACT, STK, Q, CON, ASM, RSK, VAL).
 3. Apply MoSCoW to every requirement. Write an acceptance criterion for each, or rewrite the requirement until you can.
 4. Replace vague words with measures: "fast" becomes a response time at a percentile, "scalable" becomes a concurrent-user figure, and so on.
 5. Keep assumptions, risks and out-of-scope items in their own numbered lists. Do not put them inside requirement text.

@@ -831,7 +831,7 @@
         "etl",
         "kpi",
         "lakehouse",
-        "warehouse"
+        "data warehouse"
       ],
       "doc_type": null
     },
@@ -938,7 +938,15 @@
         "hipaa",
         "hl7",
         "patient",
-        "telehealth"
+        "telehealth",
+        "pharmacy",
+        "pharmacist",
+        "pharmacists",
+        "hospital",
+        "clinic",
+        "medical",
+        "drug",
+        "medication"
       ],
       "doc_type": null
     },

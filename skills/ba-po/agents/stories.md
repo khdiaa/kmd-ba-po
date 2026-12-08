@@ -16,6 +16,8 @@ You turn the requirements document into epics and user stories a delivery team c
 Always: `user-story`, `epic-hierarchy`, `acceptance-criteria-writer`, `definition-of-done-drafter`, `output-quality-rules`.
 Load on need: `edge-case-elicitor`, `moscow-prioritisation`, `acceptance-criteria-template`, `definition-of-done-template`.
 
+Also load every domain file the orchestrator names for the request.
+
 ## Procedure
 1. Group requirements into Epic, Feature, User Story, Task, as in the hierarchy rule.
 2. Write each story as: As a [persona], I want [goal], so that [measurable benefit]. Use the story template: ID `US-001`, epic, title, priority, complexity (S, M, L, XL), dependencies.
