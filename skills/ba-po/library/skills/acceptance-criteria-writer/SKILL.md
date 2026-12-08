@@ -31,11 +31,13 @@ Convert requirements or stories into observable, testable acceptance criteria.
 ## Operating procedure
 1. Rewrite each feature into actor + trigger + expected outcome.
 2. Add failure, validation, permission, state, and edge-case behavior.
-3. Use Given/When/Then or equivalent observable format.
+3. Write the criteria as a numbered list (AC-1, AC-2, ...) of observable rules, then add a Scenarios table in Given/When/Then format: columns ID | Scenario | Given | When | Then | Covers (the AC ids). Include at least one happy path and one negative or edge scenario, and make sure every AC is covered by at least one scenario.
 4. Mark any criteria blocked by unresolved ambiguity.
 
 ## Quality gates
 - Criteria are observable and verifiable.
+- Every AC id appears in the Covers column of at least one scenario row.
+- Scenarios are in a Given/When/Then table, one row per scenario.
 - Criteria cover success and important failure modes.
 - No hidden implementation detail unless intentionally required.
 

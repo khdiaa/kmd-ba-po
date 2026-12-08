@@ -18,8 +18,15 @@ Complexity: S / M / L / XL
 Dependencies: [US-xxx or none]
 
 Acceptance Criteria:
-- Given [context], When [action], Then [outcome].
-- Given [context], When [action], Then [outcome].
+- AC-1: [Observable, testable rule the story must satisfy]
+- AC-2: [Observable, testable rule the story must satisfy]
+
+Scenarios:
+| ID | Scenario | Given | When | Then | Covers |
+|----|----------|-------|------|------|--------|
+| US-001-S1 | [Happy path] | [context] | [action] | [outcome] | AC-1 |
+| US-001-S2 | [Negative / validation] | [context] | [action] | [outcome] | AC-2 |
+| US-001-S3 | [Edge case / permission] | [context] | [action] | [outcome] | AC-1, AC-2 |
 
 Definition of Ready:
 - [ ] Story is understood by the team

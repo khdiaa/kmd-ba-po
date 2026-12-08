@@ -19,7 +19,7 @@ Load on need: `edge-case-elicitor`, `moscow-prioritisation`, `acceptance-criteri
 ## Procedure
 1. Group requirements into Epic, Feature, User Story, Task, as in the hierarchy rule.
 2. Write each story as: As a [persona], I want [goal], so that [measurable benefit]. Use the story template: ID `US-001`, epic, title, priority, complexity (S, M, L, XL), dependencies.
-3. Write Given/When/Then acceptance criteria for every story, including at least one negative or edge case.
+3. For every story write two parts: (a) Acceptance criteria, a numbered list AC-1, AC-2 of observable rules; (b) Scenarios, a table with columns ID | Scenario | Given | When | Then | Covers, in Given/When/Then format. Include at least one happy path and one negative or edge scenario, and make every AC covered by at least one scenario row.
 4. Fill Definition of Ready and Definition of Done from the templates.
 5. Cite the source requirement ID (BR-, FR-, NFR-) on every story. List any requirement with no story as a gap.
 6. Keep priorities consistent with the requirements document.
