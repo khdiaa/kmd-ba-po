@@ -2,7 +2,9 @@
 
 One installable skill, `ba-po`, that turns a business brief into analysis, validated requirements (BRD, PRD, SRS or FRD) and user stories. It runs a staged pipeline of subagents and loads only the skills each stage needs from a private library of 97 items.
 
-The skill library builds on, and extends with my own work, two MIT-licensed projects:
+Created by Khaled. The orchestrator, staged pipeline, router, manifest and validator, stage agents, gates and resume logic, workspace contract, installers, and the user story and acceptance criteria format (criteria list plus Given/When/Then scenarios table) are my own work.
+
+The skill library adopts and builds on two MIT-licensed projects:
 
 - [45ck/business-analysis-skills](https://github.com/45ck/business-analysis-skills)
 - [devfolorunso/business-analyst-agent-skill](https://github.com/devfolorunso/business-analyst-agent-skill)
