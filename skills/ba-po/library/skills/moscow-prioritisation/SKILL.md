@@ -1,3 +1,7 @@
+---
+name: "moscow-prioritisation"
+description: "Prioritise requirements or scope items into Must, Should, Could, and Won’t."
+---
 ## Purpose
 Prioritise requirements or scope items into Must, Should, Could, and Won’t.
 

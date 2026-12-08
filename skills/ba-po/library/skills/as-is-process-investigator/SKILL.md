@@ -1,5 +1,6 @@
 ---
 name: "as-is-process-investigator"
+description: "Document and analyze the current-state process, including actors, steps, decisions, delays, pain points, exceptions, and unofficial workarounds."
 pack: "business-analysis-pack"
 purpose: "Document and analyze the current-state process, including actors, steps, decisions, delays, pain points, exceptions, and unofficial workarounds."
 inputs: ["interview notes", "observation notes", "documents", "current system/process context"]

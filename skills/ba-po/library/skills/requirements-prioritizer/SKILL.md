@@ -1,5 +1,6 @@
 ---
 name: "requirements-prioritizer"
+description: "Prioritize requirements using impact, risk, dependency, stakeholder value, and delivery sequencing."
 pack: "requirements-discovery-pack"
 purpose: "Prioritize requirements using impact, risk, dependency, stakeholder value, and delivery sequencing."
 inputs: ["requirements", "business goals", "constraints", "dependencies", "risks"]

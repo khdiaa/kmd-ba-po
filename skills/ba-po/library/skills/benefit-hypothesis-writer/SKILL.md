@@ -1,5 +1,6 @@
 ---
 name: "benefit-hypothesis-writer"
+description: "Turn proposed process or system changes into explicit benefit hypotheses with measurable expected outcomes and assumptions."
 pack: "business-analysis-pack"
 purpose: "Turn proposed process or system changes into explicit benefit hypotheses with measurable expected outcomes and assumptions."
 inputs: ["problem statement", "as-is findings", "to-be proposal", "stakeholder goals", "baseline pain points"]

@@ -1,3 +1,7 @@
+---
+name: "prototype-elicitation"
+description: "Use sketches, mock-ups, or prototypes to expose assumptions and refine requirements."
+---
 ## Purpose
 Use sketches, mock-ups, or prototypes to expose assumptions and refine requirements.
 

@@ -1,3 +1,7 @@
+---
+name: "swot-prioritisation"
+description: "Map strengths, weaknesses, opportunities, and threats, then prioritise the few that matter most."
+---
 ## Purpose
 Map strengths, weaknesses, opportunities, and threats, then prioritise the few that matter most.
 

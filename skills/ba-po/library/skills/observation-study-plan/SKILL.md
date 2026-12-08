@@ -1,3 +1,7 @@
+---
+name: "observation-study-plan"
+description: "Design a workplace observation approach to uncover real process behavior, not just reported behavior."
+---
 ## Purpose
 Design a workplace observation approach to uncover real process behavior, not just reported behavior.
 

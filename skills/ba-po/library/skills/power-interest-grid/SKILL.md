@@ -1,3 +1,7 @@
+---
+name: "power-interest-grid"
+description: "Classify stakeholders by influence and interest to guide engagement effort."
+---
 ## Purpose
 Classify stakeholders by influence and interest to guide engagement effort.
 

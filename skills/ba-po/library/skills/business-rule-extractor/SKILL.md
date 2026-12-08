@@ -1,5 +1,6 @@
 ---
 name: "business-rule-extractor"
+description: "Extract explicit and implicit business rules from interviews, documents, process descriptions, and system behavior."
 pack: "business-analysis-pack"
 purpose: "Extract explicit and implicit business rules from interviews, documents, process descriptions, and system behavior."
 inputs: ["documents", "interview notes", "process notes", "system descriptions"]

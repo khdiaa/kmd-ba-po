@@ -1,3 +1,7 @@
+---
+name: "raci-matrix"
+description: "Assign Responsible, Accountable, Consulted, and Informed roles to major tasks or deliverables."
+---
 ## Purpose
 Assign Responsible, Accountable, Consulted, and Informed roles to major tasks or deliverables.
 

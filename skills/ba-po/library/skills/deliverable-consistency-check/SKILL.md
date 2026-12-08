@@ -1,3 +1,7 @@
+---
+name: "deliverable-consistency-check"
+description: "Check consistency across terminology, scope, roles, models, and requirements."
+---
 ## Purpose
 Check consistency across terminology, scope, roles, models, and requirements.
 

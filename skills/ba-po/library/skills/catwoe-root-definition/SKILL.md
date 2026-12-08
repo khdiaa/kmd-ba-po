@@ -1,3 +1,7 @@
+---
+name: "catwoe-root-definition"
+description: "Define a purposeful activity system using CATWOE and produce a root definition."
+---
 ## Purpose
 Define a purposeful activity system using CATWOE and produce a root definition.
 

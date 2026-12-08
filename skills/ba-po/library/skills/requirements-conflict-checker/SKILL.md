@@ -1,5 +1,6 @@
 ---
 name: "requirements-conflict-checker"
+description: "Detect contradictions, tension, or incompatible expectations across requirements, business rules, policies, and constraints."
 pack: "requirements-discovery-pack"
 purpose: "Detect contradictions, tension, or incompatible expectations across requirements, business rules, policies, and constraints."
 inputs: ["requirements set", "business rules", "constraints", "assumptions"]

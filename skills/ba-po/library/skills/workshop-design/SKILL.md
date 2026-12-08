@@ -1,3 +1,7 @@
+---
+name: "workshop-design"
+description: "Plan a facilitated workshop for collaborative elicitation, alignment, or prioritisation."
+---
 ## Purpose
 Plan a facilitated workshop for collaborative elicitation, alignment, or prioritisation.
 

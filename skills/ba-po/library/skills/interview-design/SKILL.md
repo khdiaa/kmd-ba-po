@@ -1,3 +1,7 @@
+---
+name: "interview-design"
+description: "Plan stakeholder interviews that generate usable, structured insights."
+---
 ## Purpose
 Plan stakeholder interviews that generate usable, structured insights.
 

@@ -1,3 +1,7 @@
+---
+name: "value-proposition-analysis"
+description: "Clarify what value is delivered, to whom, and through which gain creators or pain relievers."
+---
 ## Purpose
 Clarify what value is delivered, to whom, and through which gain creators or pain relievers.
 

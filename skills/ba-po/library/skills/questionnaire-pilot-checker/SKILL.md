@@ -1,5 +1,6 @@
 ---
 name: "questionnaire-pilot-checker"
+description: "Review a draft questionnaire for ambiguity, bias, fatigue, ordering issues, and poor measurement design before distribution."
 pack: "business-analysis-pack"
 purpose: "Review a draft questionnaire for ambiguity, bias, fatigue, ordering issues, and poor measurement design before distribution."
 inputs: ["questionnaire draft", "target audience", "research goal"]

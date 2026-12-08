@@ -1,5 +1,6 @@
 ---
 name: "edge-case-elicitor"
+description: "Generate realistic boundary, invalid, exceptional, and rarely discussed cases from normal requirements."
 pack: "requirements-discovery-pack"
 purpose: "Generate realistic boundary, invalid, exceptional, and rarely discussed cases from normal requirements."
 inputs: ["requirements", "acceptance criteria", "data rules", "workflow states"]

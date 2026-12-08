@@ -1,3 +1,7 @@
+---
+name: "requirements-packager"
+description: "Assemble BA outputs into a coherent, reusable requirements or analysis pack."
+---
 ## Purpose
 Assemble BA outputs into a coherent, reusable requirements or analysis pack.
 

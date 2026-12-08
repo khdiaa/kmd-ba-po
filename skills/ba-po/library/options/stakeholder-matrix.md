@@ -1,5 +1,5 @@
 ---
-name: stakeholder-analysis
+name: stakeholder-matrix
 description: Stakeholder matrix, RACI and communication plan.
 ---
 # Stakeholder Analysis

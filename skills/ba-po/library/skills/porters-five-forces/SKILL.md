@@ -1,3 +1,7 @@
+---
+name: "porters-five-forces"
+description: "Assess competitive pressure from entrants, suppliers, buyers, substitutes, and rivalry."
+---
 ## Purpose
 Assess competitive pressure from entrants, suppliers, buyers, substitutes, and rivalry.
 

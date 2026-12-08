@@ -1,5 +1,6 @@
 ---
 name: "acceptance-criteria-writer"
+description: "Convert requirements or stories into observable, testable acceptance criteria."
 pack: "requirements-discovery-pack"
 purpose: "Convert requirements or stories into observable, testable acceptance criteria."
 inputs: ["requirements", "story or feature description", "constraints", "business rules"]

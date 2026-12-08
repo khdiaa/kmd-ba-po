@@ -1,3 +1,7 @@
+---
+name: "business-problem-framing"
+description: "Frame a business problem or opportunity before solutioning."
+---
 ## Purpose
 Frame a business problem or opportunity before solutioning.
 

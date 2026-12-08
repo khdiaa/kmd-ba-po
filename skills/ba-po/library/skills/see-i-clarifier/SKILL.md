@@ -1,3 +1,7 @@
+---
+name: "see-i-clarifier"
+description: "Clarify a concept using State, Elaborate, Exemplify, and Illustrate."
+---
 ## Purpose
 Clarify a concept using State, Elaborate, Exemplify, and Illustrate.
 

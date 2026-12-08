@@ -1,5 +1,6 @@
 ---
 name: "proto-requirements-normalizer"
+description: "Normalize rough issue text, chat notes, meeting bullets, or client messages into a usable proto-spec before formal analysis."
 pack: "requirements-discovery-pack"
 purpose: "Normalize rough issue text, chat notes, meeting bullets, or client messages into a usable proto-spec before formal analysis."
 inputs: ["raw notes", "messages", "issue text", "meeting bullets"]

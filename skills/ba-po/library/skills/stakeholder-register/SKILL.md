@@ -1,3 +1,7 @@
+---
+name: "stakeholder-register"
+description: "Identify stakeholders, their roles, interests, concerns, influence, and likely impact on the work."
+---
 ## Purpose
 Identify stakeholders, their roles, interests, concerns, influence, and likely impact on the work.
 

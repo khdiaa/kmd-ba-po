@@ -1,5 +1,6 @@
 ---
 name: "ambiguity-hunter"
+description: "Find ambiguous wording that makes a requirement unverifiable, inconsistent, or open to multiple interpretations."
 pack: "requirements-discovery-pack"
 purpose: "Find ambiguous wording that makes a requirement unverifiable, inconsistent, or open to multiple interpretations."
 inputs: ["requirements", "stories", "spec sections", "policy text"]

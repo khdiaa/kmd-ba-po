@@ -1,5 +1,6 @@
 ---
 name: "stakeholder-communication-planner"
+description: "Define what each stakeholder group needs to know, when they need it, and how they should be engaged through the analysis lifecycle."
 pack: "business-analysis-pack"
 purpose: "Define what each stakeholder group needs to know, when they need it, and how they should be engaged through the analysis lifecycle."
 inputs: ["stakeholder map", "power-interest matrix", "project timeline", "decision points"]

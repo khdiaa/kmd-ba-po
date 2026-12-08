@@ -1,5 +1,6 @@
 ---
 name: "pyramid-funnel-diamond-interviewer"
+description: "Choose and apply the right interview question structure: pyramid, funnel, or diamond, based on stakeholder type and elicitation objective."
 pack: "business-analysis-pack"
 purpose: "Choose and apply the right interview question structure: pyramid, funnel, or diamond, based on stakeholder type and elicitation objective."
 inputs: ["interview goal", "stakeholder type", "topic sensitivity", "known context"]

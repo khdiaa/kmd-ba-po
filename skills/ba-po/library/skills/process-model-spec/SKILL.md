@@ -1,3 +1,7 @@
+---
+name: "process-model-spec"
+description: "Specify a process model clearly enough that a UML activity diagram or BPMN model can be drawn consistently."
+---
 ## Purpose
 Specify a process model clearly enough that a UML activity diagram or BPMN model can be drawn consistently.
 

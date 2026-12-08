@@ -1,3 +1,7 @@
+---
+name: "ssm-analysis"
+description: "Apply Soft Systems Methodology for ambiguous, multi-perspective, sociotechnical problems."
+---
 ## Purpose
 Apply Soft Systems Methodology for ambiguous, multi-perspective, sociotechnical problems.
 

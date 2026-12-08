@@ -1,3 +1,7 @@
+---
+name: "process-modelling-and-improvement"
+description: "Understand the current process, surface pain points, and define an improved target process."
+---
 ## Purpose
 Understand the current process, surface pain points, and define an improved target process.
 

@@ -1,5 +1,6 @@
 ---
 name: "requirements-traceability-starter"
+description: "Create an initial traceability structure linking goals, requirements, acceptance criteria, design items, and tests."
 pack: "requirements-discovery-pack"
 purpose: "Create an initial traceability structure linking goals, requirements, acceptance criteria, design items, and tests."
 inputs: ["goals", "requirements", "acceptance criteria", "design placeholders"]

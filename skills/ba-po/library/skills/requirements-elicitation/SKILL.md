@@ -1,3 +1,7 @@
+---
+name: "requirements-elicitation"
+description: "Choose and plan the right elicitation mix across interviews, questionnaires, workshops, observation, and prototypes."
+---
 ## Purpose
 Choose and plan the right elicitation mix across interviews, questionnaires, workshops, observation, and prototypes.
 

@@ -1,3 +1,7 @@
+---
+name: "pestle-analysis"
+description: "Systematically scan the external environment across political, economic, sociocultural, technological, legal, and environmental dimensions."
+---
 ## Purpose
 Systematically scan the external environment across political, economic, sociocultural, technological, legal, and environmental dimensions.
 

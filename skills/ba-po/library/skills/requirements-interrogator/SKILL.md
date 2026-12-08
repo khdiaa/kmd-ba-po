@@ -1,5 +1,6 @@
 ---
 name: "requirements-interrogator"
+description: "Run a disciplined clarification pass that pressure-tests requirements, surfaces hidden constraints, and exposes ambiguity early."
 pack: "requirements-discovery-pack"
 purpose: "Run a disciplined clarification pass that pressure-tests requirements, surfaces hidden constraints, and exposes ambiguity early."
 inputs: ["problem statement", "existing requirements", "stakeholders", "project constraints"]

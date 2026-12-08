@@ -1,3 +1,7 @@
+---
+name: "evidence-gap-review"
+description: "Find where conclusions outrun evidence and identify what still needs to be learned."
+---
 ## Purpose
 Find where conclusions outrun evidence and identify what still needs to be learned.
 

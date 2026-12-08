@@ -1,5 +1,6 @@
 ---
 name: "probe-question-generator"
+description: "Generate follow-up probe questions that push past generic answers into evidence, examples, rules, edge cases, and pain points."
 pack: "business-analysis-pack"
 purpose: "Generate follow-up probe questions that push past generic answers into evidence, examples, rules, edge cases, and pain points."
 inputs: ["base questions", "analysis theme", "stakeholder type", "current answers if any"]

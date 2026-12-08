@@ -1,3 +1,7 @@
+---
+name: "stakeholder-analysis"
+description: "Build a practical stakeholder management pack, not just a list of names."
+---
 ## Purpose
 Build a practical stakeholder management pack, not just a list of names.
 

@@ -1,5 +1,6 @@
 ---
 name: "assumption-extractor"
+description: "Identify what the request is quietly assuming about users, systems, processes, policies, data, budgets, and timelines."
 pack: "requirements-discovery-pack"
 purpose: "Identify what the request is quietly assuming about users, systems, processes, policies, data, budgets, and timelines."
 inputs: ["brief", "requirements", "architecture notes", "project plan"]

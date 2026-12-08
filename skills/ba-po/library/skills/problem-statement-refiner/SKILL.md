@@ -1,5 +1,6 @@
 ---
 name: "problem-statement-refiner"
+description: "Turn a vague idea, pain point, or project brief into a crisp problem statement with objective, scope, stakeholders, constraints, and success criteria."
 pack: "requirements-discovery-pack"
 purpose: "Turn a vague idea, pain point, or project brief into a crisp problem statement with objective, scope, stakeholders, constraints, and success criteria."
 inputs: ["raw brief", "business context", "user/stakeholder context", "known constraints", "known goals"]

@@ -1,3 +1,7 @@
+---
+name: "use-case-specification"
+description: "Define actors, triggers, flows, exceptions, and outcomes for user-system interactions."
+---
 ## Purpose
 Define actors, triggers, flows, exceptions, and outcomes for user-system interactions.
 

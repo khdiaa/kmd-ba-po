@@ -1,5 +1,6 @@
 ---
 name: "breakout-structure-designer"
+description: "Design breakout exercises that help groups generate structured output instead of parallel confusion."
 pack: "business-analysis-pack"
 purpose: "Design breakout exercises that help groups generate structured output instead of parallel confusion."
 inputs: ["workshop agenda", "participants", "objective", "artifact target"]

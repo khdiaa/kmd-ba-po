@@ -1,5 +1,6 @@
 ---
 name: "constraint-detector"
+description: "Identify hard boundaries that shape the solution space: technical, legal, organizational, financial, time, platform, and integration constraints."
 pack: "requirements-discovery-pack"
 purpose: "Identify hard boundaries that shape the solution space: technical, legal, organizational, financial, time, platform, and integration constraints."
 inputs: ["requirements", "project brief", "platform notes", "org policies", "integration context"]

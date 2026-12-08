@@ -1,3 +1,7 @@
+---
+name: "strategy-analysis"
+description: "Combine strategic lenses into one coherent diagnosis and decision memo."
+---
 ## Purpose
 Combine strategic lenses into one coherent diagnosis and decision memo.
 

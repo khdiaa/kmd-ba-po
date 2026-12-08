@@ -1,3 +1,7 @@
+---
+name: "assumptions-constraints-log"
+description: "Extract and normalise assumptions, constraints, and dependencies into one visible register."
+---
 ## Purpose
 Extract and normalise assumptions, constraints, and dependencies into one visible register.
 

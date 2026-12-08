@@ -1,3 +1,7 @@
+---
+name: "requirements-quality-check"
+description: "Evaluate whether requirements are clear, feasible, testable, prioritised, and traceable."
+---
 ## Purpose
 Evaluate whether requirements are clear, feasible, testable, prioritised, and traceable.
 

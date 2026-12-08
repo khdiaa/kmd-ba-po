@@ -1,0 +1,1268 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "acceptance-criteria-writer",
+      "path": "library/skills/acceptance-criteria-writer/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "stories"
+      ],
+      "triggers": [
+        "acceptance criteria writer"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "ambiguity-hunter",
+      "path": "library/skills/ambiguity-hunter/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "ambiguity hunter"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "as-is-process-investigator",
+      "path": "library/skills/as-is-process-investigator/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "as is process investigator"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "assumption-extractor",
+      "path": "library/skills/assumption-extractor/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "assumption extractor"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "assumptions-constraints-log",
+      "path": "library/skills/assumptions-constraints-log/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "assumptions constraints log"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "benefit-hypothesis-writer",
+      "path": "library/skills/benefit-hypothesis-writer/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "benefit hypothesis writer"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "breakout-structure-designer",
+      "path": "library/skills/breakout-structure-designer/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "breakout structure designer"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "business-problem-framing",
+      "path": "library/skills/business-problem-framing/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "business problem framing"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "business-rule-extractor",
+      "path": "library/skills/business-rule-extractor/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "business rule extractor"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "catwoe-root-definition",
+      "path": "library/skills/catwoe-root-definition/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "catwoe root definition"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "constraint-detector",
+      "path": "library/skills/constraint-detector/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "constraint detector"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "critical-thinking-bias-check",
+      "path": "library/skills/critical-thinking-bias-check/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "critical thinking bias check"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "definition-of-done-drafter",
+      "path": "library/skills/definition-of-done-drafter/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "stories"
+      ],
+      "triggers": [
+        "definition of done drafter"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "deliverable-consistency-check",
+      "path": "library/skills/deliverable-consistency-check/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "deliverable consistency check"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "edge-case-elicitor",
+      "path": "library/skills/edge-case-elicitor/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "stories"
+      ],
+      "triggers": [
+        "edge case elicitor"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "evidence-gap-review",
+      "path": "library/skills/evidence-gap-review/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "evidence gap review"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "functional-vs-nonfunctional-splitter",
+      "path": "library/skills/functional-vs-nonfunctional-splitter/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "functional vs nonfunctional splitter"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "interview-design",
+      "path": "library/skills/interview-design/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "interview design"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "moscow-prioritisation",
+      "path": "library/skills/moscow-prioritisation/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "moscow prioritisation"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "observation-study-plan",
+      "path": "library/skills/observation-study-plan/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "observation study plan"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "pestle-analysis",
+      "path": "library/skills/pestle-analysis/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "pestle analysis"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "porters-five-forces",
+      "path": "library/skills/porters-five-forces/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "porters five forces"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "power-interest-grid",
+      "path": "library/skills/power-interest-grid/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "power interest grid"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "probe-question-generator",
+      "path": "library/skills/probe-question-generator/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "probe question generator"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "problem-statement-refiner",
+      "path": "library/skills/problem-statement-refiner/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "problem statement refiner"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "process-model-spec",
+      "path": "library/skills/process-model-spec/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "process model spec"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "process-modelling-and-improvement",
+      "path": "library/skills/process-modelling-and-improvement/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "process modelling and improvement"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "proto-requirements-normalizer",
+      "path": "library/skills/proto-requirements-normalizer/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "proto requirements normalizer"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "prototype-elicitation",
+      "path": "library/skills/prototype-elicitation/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "prototype elicitation"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "pyramid-funnel-diamond-interviewer",
+      "path": "library/skills/pyramid-funnel-diamond-interviewer/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "pyramid funnel diamond interviewer"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "questionnaire-design",
+      "path": "library/skills/questionnaire-design/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "questionnaire design"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "questionnaire-pilot-checker",
+      "path": "library/skills/questionnaire-pilot-checker/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "questionnaire pilot checker"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "raci-matrix",
+      "path": "library/skills/raci-matrix/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "raci matrix"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "raci-rasci-builder",
+      "path": "library/skills/raci-rasci-builder/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "raci rasci builder"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-conflict-checker",
+      "path": "library/skills/requirements-conflict-checker/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "requirements conflict checker"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-elicitation",
+      "path": "library/skills/requirements-elicitation/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "requirements elicitation"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-gap-auditor",
+      "path": "library/skills/requirements-gap-auditor/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "requirements gap auditor"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-interrogator",
+      "path": "library/skills/requirements-interrogator/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba",
+        "validation"
+      ],
+      "triggers": [
+        "requirements interrogator"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-packager",
+      "path": "library/skills/requirements-packager/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "requirements packager"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-prioritizer",
+      "path": "library/skills/requirements-prioritizer/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "requirements prioritizer"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-quality-check",
+      "path": "library/skills/requirements-quality-check/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "validation"
+      ],
+      "triggers": [
+        "requirements quality check"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-traceability-starter",
+      "path": "library/skills/requirements-traceability-starter/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "requirements traceability starter"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "see-i-clarifier",
+      "path": "library/skills/see-i-clarifier/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "see i clarifier"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "ssm-analysis",
+      "path": "library/skills/ssm-analysis/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "ssm analysis"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "stakeholder-analysis",
+      "path": "library/skills/stakeholder-analysis/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "stakeholder analysis"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "stakeholder-communication-planner",
+      "path": "library/skills/stakeholder-communication-planner/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "stakeholder communication planner"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "stakeholder-register",
+      "path": "library/skills/stakeholder-register/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "stakeholder register"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "strategy-analysis",
+      "path": "library/skills/strategy-analysis/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "strategy analysis"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "swot-prioritisation",
+      "path": "library/skills/swot-prioritisation/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "swot prioritisation"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "to-be-process-designer",
+      "path": "library/skills/to-be-process-designer/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "to be process designer"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "use-case-specification",
+      "path": "library/skills/use-case-specification/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "use case specification"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "value-proposition-analysis",
+      "path": "library/skills/value-proposition-analysis/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "value proposition analysis"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "workshop-design",
+      "path": "library/skills/workshop-design/SKILL.md",
+      "kind": "skill",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [
+        "workshop design"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "acceptance-criteria-template",
+      "path": "library/templates/ba/acceptance-criteria-template.md",
+      "kind": "template",
+      "stages": [
+        "stories"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "assumptions-and-constraints-template",
+      "path": "library/templates/ba/assumptions-and-constraints-template.md",
+      "kind": "template",
+      "stages": [
+        "ba",
+        "validation"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "benefit-hypothesis-template",
+      "path": "library/templates/ba/benefit-hypothesis-template.md",
+      "kind": "template",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "business-rules-template",
+      "path": "library/templates/ba/business-rules-template.md",
+      "kind": "template",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "definition-of-done-template",
+      "path": "library/templates/ba/definition-of-done-template.md",
+      "kind": "template",
+      "stages": [
+        "stories"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "problem-statement-template",
+      "path": "library/templates/ba/problem-statement-template.md",
+      "kind": "template",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "process-analysis-template",
+      "path": "library/templates/ba/process-analysis-template.md",
+      "kind": "template",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "questionnaire-template",
+      "path": "library/templates/ba/questionnaire-template.md",
+      "kind": "template",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "raci-matrix-template",
+      "path": "library/templates/ba/raci-matrix-template.csv",
+      "kind": "template",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "requirements-register-template",
+      "path": "library/templates/ba/requirements-register-template.md",
+      "kind": "template",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "traceability-matrix-template",
+      "path": "library/templates/ba/traceability-matrix-template.csv",
+      "kind": "template",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "agile",
+      "path": "library/domains/agile.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "agile",
+        "backlog",
+        "kanban",
+        "pi planning",
+        "safe",
+        "scrum",
+        "sprint",
+        "story map"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "cloud-migration",
+      "path": "library/domains/cloud-migration.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "aws",
+        "azure",
+        "cloud",
+        "gcp",
+        "lift-and-shift",
+        "migration",
+        "modernization"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "compliance",
+      "path": "library/domains/compliance.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "audit",
+        "compliance",
+        "data retention",
+        "gdpr",
+        "iso 27001",
+        "regulatory",
+        "sox"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "data-bi",
+      "path": "library/domains/data-bi.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "analytics",
+        "bi",
+        "dashboard",
+        "data",
+        "etl",
+        "kpi",
+        "lakehouse",
+        "warehouse"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "digital-transformation",
+      "path": "library/domains/digital-transformation.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "cx",
+        "digital transformation",
+        "legacy",
+        "maturity",
+        "modernization roadmap"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "ecommerce",
+      "path": "library/domains/ecommerce.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "cart",
+        "checkout",
+        "e-commerce",
+        "inventory",
+        "marketplace",
+        "oms",
+        "retail"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "erp-crm",
+      "path": "library/domains/erp-crm.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "crm",
+        "dynamics",
+        "erp",
+        "hubspot",
+        "implementation",
+        "oracle",
+        "salesforce",
+        "sap"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "fintech",
+      "path": "library/domains/fintech.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "aml",
+        "banking",
+        "fintech",
+        "fraud",
+        "kyc",
+        "lending",
+        "payments",
+        "pci-dss"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "healthcare",
+      "path": "library/domains/healthcare.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "clinical",
+        "ehr",
+        "emr",
+        "fhir",
+        "healthcare",
+        "hipaa",
+        "hl7",
+        "patient",
+        "telehealth"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "rpa",
+      "path": "library/domains/rpa.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "automation",
+        "blue prism",
+        "bot",
+        "power automate",
+        "process mining",
+        "rpa",
+        "uipath"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "saas",
+      "path": "library/domains/saas.md",
+      "kind": "domain",
+      "stages": [
+        "ba",
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [
+        "api-first",
+        "churn",
+        "freemium",
+        "multi-tenant",
+        "saas",
+        "subscription"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "brd",
+      "path": "library/docs/brd.md",
+      "kind": "doc",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "brd",
+        "business requirements"
+      ],
+      "doc_type": "BRD"
+    },
+    {
+      "id": "frd",
+      "path": "library/docs/frd.md",
+      "kind": "doc",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "frd",
+        "functional requirements"
+      ],
+      "doc_type": "FRD"
+    },
+    {
+      "id": "prd",
+      "path": "library/docs/prd.md",
+      "kind": "doc",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "prd",
+        "product requirements"
+      ],
+      "doc_type": "PRD"
+    },
+    {
+      "id": "srs",
+      "path": "library/docs/srs.md",
+      "kind": "doc",
+      "stages": [
+        "requirements"
+      ],
+      "triggers": [
+        "srs",
+        "software requirements specification"
+      ],
+      "doc_type": "SRS"
+    },
+    {
+      "id": "epic-hierarchy",
+      "path": "library/stories/epic-hierarchy.md",
+      "kind": "story",
+      "stages": [
+        "stories"
+      ],
+      "triggers": [
+        "epic"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "user-story",
+      "path": "library/stories/user-story.md",
+      "kind": "story",
+      "stages": [
+        "stories"
+      ],
+      "triggers": [
+        "user story",
+        "user stories",
+        "epic"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "business-case",
+      "path": "library/options/business-case.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "business case",
+        "roi",
+        "cost-benefit"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "data-flow-diagram",
+      "path": "library/options/data-flow-diagram.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "data flow",
+        "dfd"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "decision-log",
+      "path": "library/options/decision-log.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "decision log"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "feasibility-study",
+      "path": "library/options/feasibility-study.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "feasibility"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "gap-analysis",
+      "path": "library/options/gap-analysis.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "gap analysis",
+        "fit-gap"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "impact-analysis",
+      "path": "library/options/impact-analysis.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "impact analysis"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "process-map",
+      "path": "library/options/process-map.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "process map",
+        "swimlane",
+        "bpmn",
+        "as-is",
+        "to-be"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "rtm",
+      "path": "library/options/rtm.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "rtm",
+        "traceability matrix"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "stakeholder-matrix",
+      "path": "library/options/stakeholder-matrix.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "stakeholder matrix",
+        "raci",
+        "communication plan"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "swot",
+      "path": "library/options/swot.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "swot"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "uat-test-cases",
+      "path": "library/options/uat-test-cases.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "uat",
+        "test cases"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "vendor-evaluation",
+      "path": "library/options/vendor-evaluation.md",
+      "kind": "option",
+      "stages": [
+        "options"
+      ],
+      "triggers": [
+        "vendor evaluation",
+        "vendor scoring",
+        "vendor matrix"
+      ],
+      "doc_type": null
+    },
+    {
+      "id": "interview-framework",
+      "path": "library/standards/interview-framework.md",
+      "kind": "standard",
+      "stages": [
+        "ba"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "output-formats",
+      "path": "library/standards/output-formats.md",
+      "kind": "standard",
+      "stages": [
+        "requirements",
+        "stories",
+        "options"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "output-quality-rules",
+      "path": "library/standards/output-quality-rules.md",
+      "kind": "standard",
+      "stages": [
+        "validation",
+        "requirements",
+        "stories"
+      ],
+      "triggers": [],
+      "doc_type": null
+    },
+    {
+      "id": "senior-ba-stance",
+      "path": "library/standards/senior-ba-stance.md",
+      "kind": "standard",
+      "stages": [
+        "ba",
+        "validation"
+      ],
+      "triggers": [],
+      "doc_type": null
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 ---
 name: "requirements-gap-auditor"
+description: "Audit a requirement set for what is missing relative to common engineering needs: actors, flows, data, validation, security, operations, and lifecycle."
 pack: "requirements-discovery-pack"
 purpose: "Audit a requirement set for what is missing relative to common engineering needs: actors, flows, data, validation, security, operations, and lifecycle."
 inputs: ["requirements", "problem statement", "constraints", "assumptions", "acceptance criteria if any"]

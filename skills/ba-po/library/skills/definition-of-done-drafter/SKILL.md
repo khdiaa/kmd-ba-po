@@ -1,5 +1,6 @@
 ---
 name: "definition-of-done-drafter"
+description: "Draft a requirement-aware definition of done covering analysis, design, implementation, testing, documentation, and operational readiness."
 pack: "requirements-discovery-pack"
 purpose: "Draft a requirement-aware definition of done covering analysis, design, implementation, testing, documentation, and operational readiness."
 inputs: ["requirements", "acceptance criteria", "constraints", "quality expectations", "team process notes"]

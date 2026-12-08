@@ -1,3 +1,7 @@
+---
+name: "critical-thinking-bias-check"
+description: "Detect biased reasoning, oversimplification, hidden assumptions, and weak logic."
+---
 ## Purpose
 Detect biased reasoning, oversimplification, hidden assumptions, and weak logic.
 

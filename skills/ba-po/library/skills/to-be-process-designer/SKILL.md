@@ -1,5 +1,6 @@
 ---
 name: "to-be-process-designer"
+description: "Design an improved future-state process with clearer roles, fewer pain points, and explicit transition implications."
 pack: "business-analysis-pack"
 purpose: "Design an improved future-state process with clearer roles, fewer pain points, and explicit transition implications."
 inputs: ["as-is process findings", "business goals", "constraints", "stakeholder preferences", "risks"]

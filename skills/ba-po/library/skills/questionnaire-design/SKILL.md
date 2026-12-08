@@ -1,3 +1,7 @@
+---
+name: "questionnaire-design"
+description: "Design a survey or questionnaire for broad, structured information gathering."
+---
 ## Purpose
 Design a survey or questionnaire for broad, structured information gathering.
 

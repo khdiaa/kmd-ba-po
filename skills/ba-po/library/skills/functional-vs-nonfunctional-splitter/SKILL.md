@@ -1,5 +1,6 @@
 ---
 name: "functional-vs-nonfunctional-splitter"
+description: "Separate behaviors the system must perform from quality attributes, constraints, and operational rules."
 pack: "requirements-discovery-pack"
 purpose: "Separate behaviors the system must perform from quality attributes, constraints, and operational rules."
 inputs: ["requirements text", "scope notes", "stakeholder needs"]

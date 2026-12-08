@@ -1,5 +1,6 @@
 ---
 name: "raci-rasci-builder"
+description: "Clarify ownership, support, consultation, and accountability across analysis and delivery activities."
 pack: "business-analysis-pack"
 purpose: "Clarify ownership, support, consultation, and accountability across analysis and delivery activities."
 inputs: ["stakeholder list", "work activities", "decision points", "org context"]
